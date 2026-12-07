@@ -84,6 +84,6 @@ if __name__ == "__main__":
     # print()
     # acc1.display()
     acc2 = CurrentAccount("CA123","Tarun Mishra",100000,30000)
-    acc2.deposit(6000)
+    acc2.deposit(6500)
     acc2.withdraw(20000)
     acc2.display()
